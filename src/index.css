@@ -1,0 +1,11 @@
+body {
+  background: white;
+  color: black;
+  margin: 0;
+  padding: 0;
+}
+
+body.dark {
+  background: #121212;
+  color: white;
+}
